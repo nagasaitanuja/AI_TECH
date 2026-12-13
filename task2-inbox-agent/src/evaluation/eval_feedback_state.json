@@ -1,0 +1,9 @@
+{
+  "consecutive_unedited": {
+    "billing_payment_setup": 0
+  },
+  "autopilot_enabled": {
+    "billing_payment_setup": false
+  },
+  "human_edit_history": []
+}

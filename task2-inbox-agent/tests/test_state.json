@@ -1,0 +1,9 @@
+{
+  "consecutive_unedited": {
+    "test_revoke": 0
+  },
+  "autopilot_enabled": {
+    "test_revoke": false
+  },
+  "human_edit_history": []
+}

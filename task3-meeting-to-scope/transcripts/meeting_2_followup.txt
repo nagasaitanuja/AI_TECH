@@ -1,0 +1,17 @@
+[Transcript - Meeting 2: Follow-Up & Scope Changes Call]
+Date: October 14, 2026
+Participants: Sarah Jenkins (Client - HomeServicesHQ), Alex Rivera (AI Tech Consultant)
+
+Alex: Hi Sarah, good to speak with you again. I sent over the initial estimates. How did the team react to the breakdown?
+Sarah: Hi Alex. The fact that radius search and members-only content are built-in settings was a huge relief! That saved us thousands right there.
+Alex: That's our priority as technical consultants—never charge for custom coding when a toggle already exists. Now, what updates or changes do you have for the scope?
+Sarah: A few important changes. First, our board decided to put the native iOS and Android mobile app on hold for Q2. We want to cut that completely from this launch phase.
+Alex: Noted. Removing custom mobile app development from current SOW.
+Sarah: Second, we definitely want to proceed with the radius search, the Stripe payment configuration, and the members-only gated guides.
+Alex: Excellent. Those three remain locked in scope.
+Sarah: Third, we have two new requests. We realized we need an automated mass email campaign system to broadcast newsletters and onboarding emails to all registered contractors once a week.
+Alex: Good addition. We can configure that. What's the second new request?
+Sarah: We want an automated AI voice phone agent. When homeowners call our support phone number, an AI voice should answer 24/7, ask what service they need, transcribe the audio, and SMS the contractor.
+Alex: That's an advanced telephony AI integration involving Twilio and speech-to-text models. That is definitely new work outside the original quote and will require a Change Order.
+Sarah: That makes total sense. Can you generate an updated Scope of Work showing what was removed, what remained, and the change order quote for the AI voice system?
+Alex: On it, Sarah. We will send the updated proposal today.

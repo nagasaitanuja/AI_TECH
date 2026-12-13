@@ -1,0 +1,18 @@
+[Transcript - Meeting 1: Initial Discovery Call]
+Date: October 10, 2026
+Participants: Sarah Jenkins (Client - HomeServicesHQ), Alex Rivera (AI Tech Consultant)
+
+Alex: Hi Sarah, thanks for joining today. Tell me about your project and what you're trying to achieve with your directory.
+Sarah: Thanks Alex. We are launching HomeServicesHQ to connect homeowners with local plumbers, roofers, and electricians. Right now, we have a few major requirements we need quotes on.
+Alex: Great. What's the first priority?
+Sarah: First, we need a zip code radius search. When a homeowner types their zip code, they should only see contractors within 15 miles. We had a developer quote us $4,000 for custom geolocation coding, which felt high.
+Alex: Understood. Radius search with location autofill. What else?
+Sarah: Second, we want members-only content. Basic homeowners can see basic listings, but we want premium articles and DIY guides locked so only registered paid members can view them.
+Alex: Perfect, subscription gated content. Next?
+Sarah: Third, we need to collect payments for member signups. We need Stripe credit card processing configured so contractors can pay $49 per month automatically.
+Alex: Standard recurring payment gateway. Anything else?
+Sarah: Yes, one big item. We want a custom native mobile app for iOS and Android where homeowners can post job requests with photo uploads, push notifications, and in-app chat with contractors.
+Alex: That's a substantial feature. Any timeline or budget constraints for that?
+Sarah: We want to launch the main directory website in 3 weeks, and the mobile app can follow. Can you put together a detailed Scope of Work with hours and developer estimates for these four items?
+Alex: Absolutely, Sarah. We will review which items can be handled by built-in platform settings versus custom development to keep your costs down, and send over the SOW.
+Sarah: Sounds wonderful. Talk soon!

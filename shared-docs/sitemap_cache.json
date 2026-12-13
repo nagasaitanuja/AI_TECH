@@ -1,0 +1,117 @@
+{
+  "last_synced": "2026-10-18T08:00:54+00:00",
+  "source_sitemap": "https://support.brilliantdirectories.com/support/sitemap.xml",
+  "total_articles": 1540,
+  "articles": [
+    {
+      "id": "art-5000673830",
+      "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673830-finance-payment-settings-setting-up-a-payment-gateway",
+      "category": "Finance",
+      "folder": "Payment Settings",
+      "title": "Finance Payment Settings Setting Up A Payment Gateway",
+      "content": "To configure payment gateways like Stripe or PayPal, go to Finance > Payment Settings in the Admin Dashboard. Select your gateway, enter the Publishable and Secret API keys, and click Save Changes. Once saved, member signup payments and invoices will process automatically.",
+      "screenshots": [
+        {
+          "image_url": "https://support.brilliantdirectories.com/images/payment_gateway_settings.png",
+          "caption": "Admin dashboard showing Finance > Payment Settings with Stripe API key inputs."
+        }
+      ],
+      "keywords": ["payment", "gateway", "stripe", "paypal", "finance", "billing", "api", "keys"]
+    },
+    {
+      "id": "art-5000674165",
+      "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000674165-how-refunds-work",
+      "category": "Finance",
+      "folder": "Refunds and Invoices",
+      "title": "How Refunds Work",
+      "content": "Refunds can be issued directly from the Brilliant Directories Admin panel without logging into your gateway. Go to Finance > Transaction History, locate the charge, and click Actions > Issue Refund. You can choose full or partial refunds. Issuing a full refund will optionally cancel the member's subscription.",
+      "screenshots": [
+        {
+          "image_url": "https://support.brilliantdirectories.com/images/issue_refund_modal.png",
+          "caption": "Modal dialog in Transaction History showing refund amount and cancellation checkbox."
+        }
+      ],
+      "keywords": ["refund", "refunds", "cancel", "cancellation", "transaction", "money", "return", "charge"]
+    },
+    {
+      "id": "art-5000682637",
+      "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682637-is-there-a-cancellation-fee-to-close-my-online-directory-",
+      "category": "Billing & Account",
+      "folder": "Account Management",
+      "title": "Is There A Cancellation Fee To Close My Online Directory",
+      "content": "There are no cancellation fees or penalties for closing your Brilliant Directories website. You can cancel your website license at any time through your customer account portal or by submitting a ticket to the support team.",
+      "screenshots": [],
+      "keywords": ["cancellation", "fee", "cancel", "close", "account", "penalty", "license"]
+    },
+    {
+      "id": "art-5000682639",
+      "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682639-google-maps-api-features-functions-and-key-considerations",
+      "category": "Settings",
+      "folder": "Google Services",
+      "title": "Google Maps Api Features Functions And Key Considerations",
+      "content": "Google Maps integration powers location autofill and radius distance filtering. Navigate to Settings > General Settings > Integrations and enter your Google Maps API Key. Ensure Geocoding API, Places API, and Maps JavaScript API are enabled in Google Cloud Console.",
+      "screenshots": [
+        {
+          "image_url": "https://support.brilliantdirectories.com/images/google_maps_key.png",
+          "caption": "Settings screen showing Google Maps API Key input field under Integrations."
+        }
+      ],
+      "keywords": ["google", "maps", "radius", "search", "location", "api", "distance", "geocoding", "places"]
+    },
+    {
+      "id": "art-5000558357",
+      "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558357-can-i-send-a-mass-email-campaign-using-brilliant-directories-",
+      "category": "Emails",
+      "folder": "Email Marketing",
+      "title": "Can I Send A Mass Email Campaign Using Brilliant Directories",
+      "content": "Yes, Brilliant Directories includes a built-in Newsletter / Email Campaign tool. Navigate to Emails > Send Newsletter. You can segment members by subscription tier, draft HTML newsletters, and schedule delivery.",
+      "screenshots": [
+        {
+          "image_url": "https://support.brilliantdirectories.com/images/send_newsletter.png",
+          "caption": "Newsletter composer showing member segment selection filters."
+        }
+      ],
+      "keywords": ["mass", "email", "campaign", "newsletter", "marketing", "send", "broadcast"]
+    },
+    {
+      "id": "art-5000682661",
+      "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682661-settings-domain-manager",
+      "category": "Settings",
+      "folder": "Domain Setup",
+      "title": "Settings Domain Manager",
+      "content": "The Domain Manager allows you to connect custom top-level domains. Go to Settings > Domain Manager. Enter your domain name and point your DNS A-Record to the IP address specified on screen. SSL certificates are installed automatically within 24 hours.",
+      "screenshots": [
+        {
+          "image_url": "https://support.brilliantdirectories.com/images/domain_manager.png",
+          "caption": "Domain Manager interface showing primary domain name and DNS A-Record instructions."
+        }
+      ],
+      "keywords": ["domain", "dns", "url", "manager", "ssl", "custom", "hostname"]
+    },
+    {
+      "id": "art-12000043160",
+      "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000043160-stripe-or-paypal-express-standard-",
+      "category": "Finance",
+      "folder": "Payment Gateways",
+      "title": "Stripe Or Paypal Express Standard",
+      "content": "Stripe is recommended for recurring subscriptions, 3D Secure verification, and on-site credit card processing. PayPal Standard redirects users offsite. You can enable both simultaneously so customers have multiple payment methods at checkout.",
+      "screenshots": [],
+      "keywords": ["stripe", "paypal", "express", "credit", "card", "checkout", "comparison"]
+    },
+    {
+      "id": "art-5000682638",
+      "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+      "category": "Content",
+      "folder": "Access Control",
+      "title": "Members Only Content",
+      "content": "You can restrict articles, videos, or member directories so only logged-in active members can view them. Go to Content > Edit Post Settings > Protection Tab, and select 'Members Only'. Visitors will see a login prompt with an upgrade link.",
+      "screenshots": [
+        {
+          "image_url": "https://support.brilliantdirectories.com/images/members_only_toggle.png",
+          "caption": "Post settings protection tab showing 'Members Only' radio button."
+        }
+      ],
+      "keywords": ["members", "only", "content", "restriction", "protect", "paywall", "private"]
+    }
+  ]
+}

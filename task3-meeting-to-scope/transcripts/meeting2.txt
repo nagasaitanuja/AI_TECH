@@ -1,0 +1,2 @@
+Client: We want members to search by zip code radius on our directory.
+Client: Also, in this second meeting, we want a custom mobile app.

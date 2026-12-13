@@ -1,0 +1,10 @@
+[Transcript - Meeting 3: Proposal Review & Final Sign-Off Call]
+Date: October 17, 2026
+Participants: Sarah Jenkins (Client - HomeServicesHQ), Alex Rivera (AI Tech Consultant)
+
+Alex: Hi Sarah, welcome to our final review before kickoff.
+Sarah: Hi Alex, I received the updated proposal and the scope diff document. Seeing the items clearly categorized made it easy to present to our CFO.
+Alex: Wonderful. To confirm: the custom mobile app was removed, saving 120 hours. Radius search, Stripe setup, and members-only protection are quoted at 1 hour each using built-in settings. The mass newsletter tool is added as a built-in configuration. And the AI voice phone agent is isolated as an optional Phase 2 change order for 40 hours.
+Sarah: Exactly. We are approving the base scope today ($400 total) and approving the Change Order for the AI phone agent ($4,000) for next sprint.
+Alex: Perfect. Both SOW documents are ready for your electronic signature, and nothing will be charged without written approval.
+Sarah: Let's do it! We are ready to sign.

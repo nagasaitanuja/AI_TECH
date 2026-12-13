@@ -1,0 +1,68 @@
+"""
+Task 2: Realistic 50 Customer Email Dataset
+Covers support, billing, refunds, custom development quotes, and escalations.
+"""
+
+SAMPLE_EMAILS = [
+    # 1-10: How-to & Features
+    {"id": "em-01", "sender": "lisa@wellnessdir.com", "subject": "How to protect blog posts for members only?", "body": "Hi, I want to make sure only paid members can view our premium directory articles. Where is this setting?", "category": "feature_how_to"},
+    {"id": "em-02", "sender": "mark@lawyershub.com", "subject": "Can I send mass email campaigns to all members?", "body": "Hello support, we are launching next week and need to send a welcome newsletter to 500 members. Does Brilliant Directories support this?", "category": "feature_how_to"},
+    {"id": "em-03", "sender": "sophia@petfinderlocal.com", "subject": "Where do I upload our company logo?", "body": "Hi there, I am setting up our homepage and cannot locate the header logo upload section.", "category": "feature_how_to"},
+    {"id": "em-04", "sender": "david@contractorconnect.org", "subject": "How to create a multi-level category hierarchy?", "body": "We need subcategories for plumbing and electrical contractors. How do we configure folder levels?", "category": "feature_how_to"},
+    {"id": "em-05", "sender": "nina@doctorfinder.io", "subject": "Can members publish their own coupons and deals?", "body": "Hello, our premium medical partners want to post special discounts on their profiles. How do we turn that on?", "category": "feature_how_to"},
+    {"id": "em-06", "sender": "brian@autotraders.net", "subject": "How to export member list to CSV?", "body": "We need to do our quarterly tax reporting. Where is the export member button located in the admin panel?", "category": "feature_how_to"},
+    {"id": "em-07", "sender": "clara@artistsguild.org", "subject": "Photo gallery limit for basic members", "body": "Can we restrict the basic tier to 3 photos while premium members can upload 20 photos?", "category": "feature_how_to"},
+    {"id": "em-08", "sender": "sam@foodiesreview.com", "subject": "How do reviews get approved?", "body": "We want to moderate restaurant reviews before they go live on our portal. Where is the moderation toggle?", "category": "feature_how_to"},
+    {"id": "em-09", "sender": "rachel@weddingspaces.com", "subject": "How to embed video on member profile", "body": "Several wedding venues want to embed YouTube and Vimeo virtual tours. Is this supported natively?", "category": "feature_how_to"},
+    {"id": "em-10", "sender": "kevin@techjobsboard.com", "subject": "Customizing the member signup email template", "body": "Where can we edit the automated welcome email that goes out when a candidate creates an account?", "category": "feature_how_to"},
+
+    # 11-20: Billing & Payment Setup
+    {"id": "em-11", "sender": "tom@dentistnetwork.com", "subject": "Setting up Stripe payment gateway", "body": "Hi, we are ready to take credit card payments. How do we paste our Stripe publishable and secret keys?", "category": "billing_payment_setup"},
+    {"id": "em-12", "sender": "elena@tutorsclub.org", "subject": "PayPal Express vs Stripe - which is better?", "body": "We want to accept monthly recurring fees. Should we connect Stripe or PayPal Express standard?", "category": "billing_payment_setup"},
+    {"id": "em-13", "sender": "jason@realestatelist.com", "subject": "How do recurring member subscriptions renew?", "body": "Do members get billed automatically on their renewal date, or do they need to log in and authorize it?", "category": "billing_payment_setup"},
+    {"id": "em-14", "sender": "amanda@fitnesscoaches.net", "subject": "Can we offer a 14-day free trial on signup?", "body": "We want new trainers to try our directory for 2 weeks before their credit card is charged. How to set this up?", "category": "billing_payment_setup"},
+    {"id": "em-15", "sender": "victor@accountantsdir.co.uk", "subject": "Collecting VAT or sales tax on memberships", "body": "We are based in the UK and need to add 20% VAT to all membership purchases. How do we enable tax calculation?", "category": "billing_payment_setup"},
+    {"id": "em-16", "sender": "chloe@beautysalons.com", "subject": "Payment failed notification to members", "body": "What happens when a member's card expires? Does the platform send an automated dunning email?", "category": "billing_payment_setup"},
+    {"id": "em-17", "sender": "eric@musicianshub.com", "subject": "Where do I see monthly revenue reports?", "body": "I need to check how many active recurring subscriptions we have this month. Where is the billing overview?", "category": "billing_payment_setup"},
+    {"id": "em-18", "sender": "stephanie@yogateachers.org", "subject": "Can members pay annually with a discount?", "body": "We want to charge $20/month or $200/year. How do we configure annual billing options?", "category": "billing_payment_setup"},
+    {"id": "em-19", "sender": "marcus@consultantsgrid.com", "subject": "Connecting two payment gateways simultaneously", "body": "Can we offer both credit card checkout via Stripe and a PayPal checkout button on the checkout page?", "category": "billing_payment_setup"},
+    {"id": "em-20", "sender": "diana@designersguild.com", "subject": "Custom invoice branding with our business VAT ID", "body": "How can we make sure our company registration number and tax ID appear on member receipts?", "category": "billing_payment_setup"},
+
+    # 21-30: Refunds & Cancellations
+    {"id": "em-21", "sender": "brad@startupco.com", "subject": "Is there a cancellation fee to close our directory?", "body": "We are shutting down our portal next month. Do you charge any cancellation fees or penalties?", "category": "refund_cancellation"},
+    {"id": "em-22", "sender": "helen@boutiqueshops.org", "subject": "How do I issue a full refund to member #4021?", "body": "A member was accidentally billed twice. How do I refund their transaction without logging into Stripe?", "category": "refund_cancellation"},
+    {"id": "em-23", "sender": "robert@landscapers.net", "subject": "Member wants partial refund for half month", "body": "A customer downgraded their listing halfway through the cycle. Can we issue a partial refund of $25?", "category": "refund_cancellation"},
+    {"id": "em-24", "sender": "vanessa@therapistsmatch.com", "subject": "What happens to listings when subscription is cancelled?", "body": "If a member cancels their recurring payment, does their directory profile disappear immediately?", "category": "refund_cancellation"},
+    {"id": "em-25", "sender": "gary@mechanicsunited.com", "subject": "Customer requesting money back guarantee", "body": "Our policy states 30-day money back guarantee. Where in the admin do I approve this refund request?", "category": "refund_cancellation"},
+    {"id": "em-26", "sender": "natalie@eventplanners.org", "subject": "Can members cancel their own subscriptions?", "body": "Where is the cancel account button in the member dashboard so users don't have to email us?", "category": "refund_cancellation"},
+    {"id": "em-27", "sender": "george@golfclubs.com", "subject": "Refund processed but customer says they haven't received it", "body": "We issued a refund yesterday. How long does it usually take to appear on the customer's bank statement?", "category": "refund_cancellation"},
+    {"id": "em-28", "sender": "kelly@cleanerspro.com", "subject": "Cancel my directory software subscription", "body": "I would like to cancel my Brilliant Directories account subscription at the end of the billing cycle.", "category": "refund_cancellation"},
+    {"id": "em-29", "sender": "frank@bakerieslocal.com", "subject": "Accidental double charge on member renewal", "body": "One of our premium bakeries was billed twice on the 1st. Please help us refund the extra charge.", "category": "refund_cancellation"},
+    {"id": "em-30", "sender": "jessica@photographershub.net", "subject": "Chargeback alert on member transaction", "body": "A member filed a dispute with their bank. What is the process for submitting proof of directory service?", "category": "refund_cancellation"},
+
+    # 31-38: Quotes & New Project Requests
+    {"id": "em-31", "sender": "ceo@venturegroup.com", "subject": "Quote request: Custom mobile app for iOS and Android", "body": "We want a custom Flutter or React Native mobile app that syncs with our directory database. Can you quote this?", "category": "quote_new_project"},
+    {"id": "em-32", "sender": "alex@tradehub.com", "subject": "Need custom API integration with Salesforce CRM", "body": "We need all new member registrations to automatically push into our corporate Salesforce CRM. How many hours to build?", "category": "quote_new_project"},
+    {"id": "em-33", "sender": "carlos@sportsleagues.org", "subject": "Estimate for custom tournament bracket module", "body": "Can you build a custom tournament bracket plugin for our directory? We need a formal proposal and hourly estimate.", "category": "quote_new_project"},
+    {"id": "em-34", "sender": "miriam@artisanmarket.com", "subject": "Custom multi-vendor marketplace checkout", "body": "We want members to sell physical goods directly on their profiles with split payments. What would this cost?", "category": "quote_new_project"},
+    {"id": "em-35", "sender": "dan@realestatepros.com", "subject": "Quote for MLS / IDX automated property feed", "body": "We want to sync 10,000 active real estate listings from our local MLS board nightly. What is your development quote?", "category": "quote_new_project"},
+    {"id": "em-36", "sender": "laura@travelguides.io", "subject": "Estimate for custom interactive map with 3D pins", "body": "We need custom Mapbox styling with 3D cluster pins for tourist attractions. Please send an estimate.", "category": "quote_new_project"},
+    {"id": "em-37", "sender": "steve@hiringnow.com", "subject": "AI resume parsing integration quote", "body": "Can you build an AI microservice that reads uploaded PDF resumes and auto-fills candidate profiles?", "category": "quote_new_project"},
+    {"id": "em-38", "sender": "olivia@coachingnetwork.com", "subject": "Need custom Zoom calendar booking integration", "body": "We want clients to book 1-on-1 coaching sessions directly on member profiles with Zoom link creation. How much to build?", "category": "quote_new_project"},
+
+    # 39-44: Settings & Customization
+    {"id": "em-39", "sender": "henry@architectsdir.com", "subject": "How to connect our custom domain name?", "body": "We bought our domain on GoDaddy. How do we point our DNS A-record to our Brilliant Directories site?", "category": "settings_customization"},
+    {"id": "em-40", "sender": "maria@medspas.org", "subject": "Enabling Google Maps radius distance search", "body": "Our visitors want to find medspas within 15 miles of their zip code. Which Google Maps APIs do we need?", "category": "settings_customization"},
+    {"id": "em-41", "sender": "kyle@brewersguild.com", "subject": "Changing default language to Spanish", "body": "We are launching a directory in Mexico. How do we change the system language and button labels to Spanish?", "category": "settings_customization"},
+    {"id": "em-42", "sender": "monica@solarinstallers.net", "subject": "Installing Google Analytics 4 tracking code", "body": "Where in the admin panel do we paste our GA4 Google Tag Manager measurement ID?", "category": "settings_customization"},
+    {"id": "em-43", "sender": "bruce@veteransnetwork.org", "subject": "Setting up subdomain for city chapters", "body": "Can we configure austin.veteransnetwork.org and miami.veteransnetwork.org as subdomains?", "category": "settings_customization"},
+    {"id": "em-44", "sender": "tina@petgroomers.com", "subject": "SEO meta tags for dynamic search results", "body": "How do we customize the title and meta description templates for our city search results pages?", "category": "settings_customization"},
+
+    # 45-50: Urgent Complaints & System Issues
+    {"id": "em-45", "sender": "angela@luxuryrentals.com", "subject": "URGENT: Checkout page throwing error on credit cards", "body": "Our members are calling us angry because the credit card form is not processing payments! Fix this immediately!", "category": "urgent_complaint"},
+    {"id": "em-46", "sender": "richard@doctorsdirectory.org", "subject": "Site is showing database connection error", "body": "Our entire live website is down and visitors are seeing an error screen. This is unacceptable, we need urgent help.", "category": "urgent_complaint"},
+    {"id": "em-47", "sender": "fiona@investorsnetwork.com", "subject": "Terrible service: our support ticket has been ignored for 3 days", "body": "We submitted an urgent ticket on Tuesday and nobody has replied. We are paying $200/month for this!", "category": "urgent_complaint"},
+    {"id": "em-48", "sender": "patrick@contractorsclub.com", "subject": "Members are receiving duplicate renewal invoices", "body": "Multiple customers were charged twice this morning! Stop all automated billing right now until this is resolved.", "category": "urgent_complaint"},
+    {"id": "em-49", "sender": "brenda@weddingvendors.net", "subject": "Google Maps stopped displaying on all search pages", "body": "The search map shows 'For development purposes only'. Our users cannot search by location at all!", "category": "urgent_complaint"},
+    {"id": "em-50", "sender": "walter@attorneysportal.com", "subject": "Security concern: spam bot registrations flooding our database", "body": "We woke up to 4,000 fake spam profiles. We demand an immediate explanation and fix for our reCAPTCHA.", "category": "urgent_complaint"}
+]
